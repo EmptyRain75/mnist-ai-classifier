@@ -34,6 +34,8 @@ Vision Transformer
 
 Softmax Regression, MLP, CNN, and Vision Transformer are developed primarily on **MNIST**. Logistic Regression introduces the binary-classification foundations on a separate binary dataset.
 
+**Beyond MNIST:** [the BERT notebook](notebooks/07_bert.ipynb) applies the same Transformer ideas to text by fine-tuning a pretrained BERT to classify six emotions. It reached 92.05% test accuracy, compared with 88.75% for Softmax Regression on word counts. This is a different task and dataset, so the result is not comparable with the MNIST results below.
+
 ## Experiment Scope
 
 The basic architecture progression continues through CNN and Vision Transformer, while the systematic experiments in this repository stop at the **MLP stage**.
